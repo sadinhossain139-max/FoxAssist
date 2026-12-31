@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FoxAssist</string>
+    <string name="service_label">FoxAssist Browser Controller</string>
+    <string name="service_description">100% offline, fast Accessibility controller for Firefox. Tap any text or button, type into fields, scroll, navigate, and control broken-screen areas using a movable floating dock or voice commands.</string>
+</resources>
